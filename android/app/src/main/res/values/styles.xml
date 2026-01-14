@@ -1,0 +1,10 @@
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- ✅ This line prevents edge-to-edge UI changes in Android 15 -->
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+        
+        <!-- Optional: Keep these for better compatibility -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+    </style>
+</resources>
